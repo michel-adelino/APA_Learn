@@ -8,7 +8,12 @@
 
 ### 🎥 Demo Video
 
+
+https://github.com/user-attachments/assets/dbff6748-1676-4730-8c88-95655ff4a196
+
+
 ##  Screenshots
+
 
 ### 🎬 App Flow Preview
 
