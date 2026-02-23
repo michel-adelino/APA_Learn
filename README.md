@@ -2,17 +2,11 @@
 
 **Learn Algorithms in a Fun and Interactive Way**
 
-> APA Learn is a Flutter educational app designed to teach classic algorithmic problems (like Knapsack and TSP) through gameplay, visual feedback, and interactive challenges.
-
 ---
 
 ## 📸 Screenshots & Demo
 
 ### 🎥 Demo Video
-
-Drive link:
-https://drive.google.com/file/d/1LVvu8wJggGvWyrWdHBafLngYcESaFv6w/view?usp=drive_link
-
 
 ##  Screenshots
 
